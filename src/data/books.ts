@@ -1,7 +1,13 @@
+import bookBotanicalAtlasImg from '../assets/images/book_botanical_atlas_1798723949870.jpg';
+import bookGlassLabyrinthImg from '../assets/images/book_glass_labyrinth_1798723949912.jpg';
+import bookNorthernStoneImg from '../assets/images/book_northern_stone_1798723949557.jpg';
+import bookQuietHoursImg from '../assets/images/book_quiet_hours_1798723950095.jpg';
+import craftBookbindingImg from '../assets/images/craft_bookbinding_studio_1798723950376.jpg';
+import heroRareBookshopImg from '../assets/images/hero_rare_bookshop_1798723947387.jpg';
 import type { Book, BookCategory, Testimonial } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_rare_bookshop_1798723947387.jpg';
-export const CRAFT_IMAGE = '/src/assets/images/craft_bookbinding_studio_1798723950376.jpg';
+export const HERO_IMAGE = heroRareBookshopImg;
+export const CRAFT_IMAGE = craftBookbindingImg;
 
 export const BOOK_CATEGORIES: BookCategory[] = [
   'All Volumes',
@@ -32,7 +38,7 @@ export const BOOKS: Book[] = [
     editionNote: 'First Printing · Numbered',
     featured: true,
     spotlight: true,
-    imageUrl: '/src/assets/images/book_glass_labyrinth_1798723949912.jpg',
+    imageUrl: bookGlassLabyrinthImg,
     coverColor: '#4A1E24',
     foilColor: '#D4B475',
     motif: 'astrolabe',
@@ -91,7 +97,7 @@ export const BOOKS: Book[] = [
     year: 2024,
     editionNote: 'Monograph · Third State',
     featured: true,
-    imageUrl: '/src/assets/images/book_northern_stone_1798723949557.jpg',
+    imageUrl: bookNorthernStoneImg,
     coverColor: '#252628',
     foilColor: '#DDD0B2',
     motif: 'arch',
@@ -149,7 +155,7 @@ export const BOOKS: Book[] = [
     year: 2024,
     editionNote: 'Limited Run · 500 Copies',
     featured: true,
-    imageUrl: '/src/assets/images/book_botanical_atlas_1798723949870.jpg',
+    imageUrl: bookBotanicalAtlasImg,
     coverColor: '#1B3D30',
     foilColor: '#CFAF6E',
     motif: 'botanical',
@@ -207,7 +213,7 @@ export const BOOKS: Book[] = [
     year: 2025,
     editionNote: 'New Release · Fine Press',
     featured: true,
-    imageUrl: '/src/assets/images/book_quiet_hours_1798723950095.jpg',
+    imageUrl: bookQuietHoursImg,
     coverColor: '#362720',
     foilColor: '#CFAF6E',
     motif: 'crescent',
