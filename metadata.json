@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Folio",
+  "description": "An independent rare bookshop and fine press offering clothbound hardcovers, first editions, and archival monographs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

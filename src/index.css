@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-obsidian: #12100e;
+  --color-umber: #1a1613;
+  --color-walnut: #231e1a;
+  --color-bark: #2e2721;
+  --color-parchment: #f4efe6;
+  --color-ivory: #e8e0d2;
+  --color-stone-warm: #a99e90;
+  --color-brass: #c8a464;
+  --color-brass-light: #d7b87e;
+  --color-brass-muted: #8c7244;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-obsidian);
+  color: var(--color-parchment);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-obsidian);
+  color: var(--color-parchment);
+}
+
+/* Subtle woven linen bookcloth texture for typographic archival cover plates */
+.cloth-grain {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 250, 240, 0.025) 0px,
+      rgba(255, 250, 240, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.08) 0px,
+      rgba(0, 0, 0, 0.08) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+/* Subtle custom scrollbars for slide-over drawers */
+.drawer-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.drawer-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.drawer-scroll::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 100, 0.28);
+  border-radius: 3px;
+}
+
+.drawer-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 164, 100, 0.45);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Accessible focus ring across all interactive elements */
+:focus-visible {
+  outline: 1.5px solid #c8a464;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
